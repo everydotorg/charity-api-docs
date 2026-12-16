@@ -8,6 +8,13 @@ For full details on what's changed, view the
 [Github repository](https://github.com/everydotorg/charity-api-docs/commits/main)
 for this documentation.
 
+## 2026-12-16
+
+- Add the `/browse` pagination depth limit (`page * take` must not exceed
+  1000)
+- Document the `/search` maximum query length (60 characters)
+- Correct the `/browse` and `/search` `take` max values (200, not 100/50)
+
 ## 2026-11-16
 
 - Correct the API key docs: the key is optional for the nonprofit details,
