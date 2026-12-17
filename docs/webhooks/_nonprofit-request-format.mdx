@@ -52,7 +52,7 @@ properties:
 - `currency: <string>`
   - Currency code as defined in
     [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217)
-- `frequency: <"Yearly"|"Monthly"|"One-time">`
+- `frequency: <"YEARLY"|"MONTHLY"|"WEEKLY"|"ONCE">`
 - `donationDate: <string Date>`
   - Date that the donation was initiated
 - `publicTestimony: <string | undefined>`
@@ -96,7 +96,7 @@ Example request body:
   "amount": "1000.00",
   "netAmount": "970.07",
   "currency": "USD",
-  "frequency": "Monthly",
+  "frequency": "MONTHLY",
 	"donationDate": "2022-02-03T05:00:16.175Z",
   "publicTestimony": "I love animals",
   "privateNote": "Thank you for the fantastic work!"
