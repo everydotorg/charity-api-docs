@@ -97,7 +97,13 @@ curl "https://partners.every.org/v0.2/search/pets?apiKey=myPublicApiKey"
 ##### Number of results
 
 Use the `take` parameter to specify the number of results to return. Maximum
-value is 50.
+value is 200.
+
+##### Maximum query length
+
+`:searchTerm` must be 60 characters or fewer. Longer queries return an error,
+so if you're searching on user input, truncate or validate the term
+client-side before sending the request.
 
 ##### Filter by cause
 
@@ -145,11 +151,16 @@ curl "https://partners.every.org/v0.2/browse/animals?apiKey=myPublicApiKey"
 ##### Results per page
 
 Use the `take` parameter to specify the number of results to return per page.
-Maximum value is 100.
+Maximum value is 200.
 
 ##### Page number
 
 Use the `page` parameter to specify which page of results you want returned.
+
+##### Pagination depth limit
+
+`page * take` must not exceed `1000`. Requests beyond this depth return an
+error.
 
 ## Response types
 
